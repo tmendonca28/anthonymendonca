@@ -7,7 +7,7 @@
 {% assign seo_image = page.image | default: '/images/profile-pic.jpg' | prepend: site.url %}
 {% assign is_article = false %}
 {% if page.url contains '/tech-learning/' or page.url contains '/non-tech-learning/' %}{% unless page.url == '/tech-learning/' or page.url == '/non-tech-learning/' %}{% assign is_article = true %}{% endunless %}{% endif %}
- <title>{% if page.url == '/' %}Anthony Mendonca | Detection Engineer &amp; Security Builder{% else %}{{ page.title | escape }} | Anthony Mendonca{% endif %}</title>
+ <title>{% if page.url == '/' %}Anthony Mendonca | Security Consultant, Detection &amp; Emulation{% else %}{{ page.title | escape }} | Anthony Mendonca{% endif %}</title>
  <meta name="viewport" content="width=device-width, initial-scale=1">
  <meta http-equiv="Content-Type" content="text/html;charset=utf-8">
  <meta name="description" content="{{ seo_description | escape }}">
@@ -39,7 +39,7 @@ body { background: #0a192f; color: #ccd6f6; font-family: 'Inter', -apple-system,
 #menu { margin: 0 auto; width: 92.5%; height: 5.5em; border-bottom: 1px solid #1d3557; }
 #menu .site-title { float: left; font-size: 225%; color: #8892b0; letter-spacing: 0.15em; padding: 0.45em 0; text-transform: uppercase; margin-left: -0.05em; }
 #menu .site-title a, #menu .site-title a:hover { color: #8892b0; text-decoration: none; }
-#menu .site-tagline { float: left; font-size: 85%; color: #8892b0; letter-spacing: 0.01em; margin: 2.2em 0 0 1.2em; padding: 0.3em 0 0.3em 1.1em; border-left: 1px solid #495670; }
+#menu .site-tagline { float: left; font-size: 75%; color: #8892b0; letter-spacing: 0.01em; margin: 2.55em 0 0 1em; padding: 0.35em 0 0.35em 1em; border-left: 1px solid #495670; }
 #menu ul.links { float: right; list-style-type: none; font-size: 80%; margin-top: 2.8em; }
 #menu ul.links li { display: inline; margin: 0 0 0 0.5em; padding: 0; }
 #menu a { border: none; color: #64ffda; }
@@ -82,7 +82,7 @@ img.right { float: right; width: 36%; aspect-ratio: 1 / 1; object-fit: cover; bo
 table { border-collapse: collapse; }
 th { text-align: left; padding-right: 2rem; }
 td { padding-right: 2em; }
-@media (max-width: 960px) {
+@media (max-width: 1020px) {
 #menu .site-tagline { display: none; }
 }
 @media (max-width: 750px) {
@@ -262,7 +262,7 @@ p.subtitle { color: #555; border-bottom-color: #e0e0e0; }
 {% else %}
  <div class="site-title"><a href="/">AGM</a></div>
 {% endif %}
- <div class="site-tagline">Detection engineer &amp; security builder</div>
+ <div class="site-tagline">Security Consultant &middot; Detection &amp; Adversary Emulation</div>
  
  <ul class="links no-print">
   <li>{% if page.url == '/' %}<b>Home</b>{% else %}<a href="/" title="Go to the home page">Home</a>{% endif %}</li>

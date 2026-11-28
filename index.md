@@ -2,7 +2,7 @@
 layout: default
 title: Anthony Mendonca
 permalink: /
-description: "London-based detection engineer and security builder at Booz Allen Hamilton, specialising in detection engineering, adversary emulation and AppSec. GPEN, GSOC, GWEB."
+description: "London-based security consultant at Booz Allen Hamilton focused on detection engineering and adversary emulation, writing on security and growth. GPEN, GSOC, GWEB."
 ---
 
 <img class="right" src="/images/profile-pic.jpg" alt="Anthony in Nairobi" title="Anthony in sunny Nairobi" />
@@ -12,7 +12,7 @@ description: "London-based detection engineer and security builder at Booz Allen
 <p class="hero-subtitle">Cybersecurity Professional</p>
 
 <div class="cv-prose">
-<p>I'm a cybersecurity professional specialising in detection engineering, adversary emulation, and application security - currently an Associate at <a href="https://www.boozallen.com/">Booz Allen Hamilton</a>, previously at <a href="https://www2.deloitte.com/uk">Deloitte UK</a>. Full detail on my <a href="/about-me/">About Me</a> page.</p>
+<p>I'm an Associate (manager level) in <a href="https://www.boozallen.com/">Booz Allen Hamilton</a>'s cyber practice, with five years in security consulting across Booz Allen and <a href="https://www2.deloitte.com/uk">Deloitte</a>. I've led client work in risk, incident response and security engineering. The work I keep coming back to is detection engineering and adversary emulation: writing detections, and building the attack tooling to check they actually work. That's where I'm going deeper. This site is where I keep everything I'm learning, from security write-ups to book notes and reflections.</p>
 </div>
 
 <div class="pills-container" style="margin: 1em 0 1.8em;">
