@@ -133,6 +133,10 @@ pre.highlight { padding: 0.9em 1.1em; border-radius: 4px; }
 .exp-entry h3 { margin: 0 0 0.2em; font-size: 100%; }
 .exp-meta { font-size: 82%; color: #8892b0; margin: 0.1em 0 0.5em; }
 .exp-entry > p { font-size: 90%; color: #8892b0; margin-top: 0; }
+.exp-bullets { list-style: none; margin: 0.2em 0 0; padding: 0; }
+.exp-bullets li { font-size: 90%; color: #8892b0; margin: 0 0 0.45em 1.2em; position: relative; }
+.exp-bullets li:last-child { margin-bottom: 0; }
+.exp-bullets li::before { content: '\25B9'; color: #64ffda; position: absolute; left: -1.2em; }
 .project-entries { margin-top: 0.5em; }
 .project-entry { border-top: 1px solid #1d3557; padding-top: 1.4em; margin-top: 1.4em; }
 .project-entry:first-child { border-top: none; padding-top: 0; margin-top: 0; }
@@ -235,6 +239,8 @@ p.subtitle { color: #555; border-bottom-color: #e0e0e0; }
 .highlight-desc { color: #555; }
 .exp-meta { color: #555; }
 .exp-entry > p { color: #444; }
+.exp-bullets li { color: #444; }
+.exp-bullets li::before { color: #000080; }
 .cert-card { border-color: #D3D3D3; }
 .cert-badge { background: #f0f0f0; }
 .cert-verified { border-color: #000080; color: #000080; }

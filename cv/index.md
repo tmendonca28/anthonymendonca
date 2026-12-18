@@ -177,19 +177,32 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
  <div class="exp-entry">
   <h3><a href="https://www.boozallen.com/">Booz Allen Hamilton</a> &ndash; Associate, Cyber (Manager level)</h3>
   <div class="exp-meta">Jan 2026 &ndash; present &middot; London, UK &middot; Promoted from Senior Consultant</div>
-  <p>Solo-built a Windows adversary emulation framework in C# and Python on the Mythic Apollo agent, adding custom tradecraft across eight capability areas from in-memory execution to C2 simulation. Wrote a custom loader (AppDomainManager injection, AMSI and ETW bypasses) that fully evaded two leading enterprise EDR platforms in testing, exposing detection gaps I then documented for the client's defence team.</p>
+  <ul class="exp-bullets">
+   <li>Solo-built a Windows adversary emulation framework in C# and Python on the Mythic Apollo agent, adding custom tradecraft across eight capability areas from in-memory execution to C2 simulation.</li>
+   <li>Wrote a custom loader (AppDomainManager injection, AMSI and ETW bypasses) that fully evaded two leading enterprise EDR platforms in testing, exposing detection gaps I then documented for the client's defence team.</li>
+  </ul>
  </div>
 
  <div class="exp-entry">
   <h3><a href="https://www.boozallen.com/">Booz Allen Hamilton</a> &ndash; Senior Consultant, Cyber</h3>
   <div class="exp-meta">Jan 2023 &ndash; Dec 2025 &middot; London, UK</div>
-  <p>Cut alert volume by 95%+ on a global retail client's noisiest Microsoft Sentinel detections, and wrote 30+ KQL rules from scratch mapping threat intel to attacker behaviour across Active Directory, endpoints and network. Designed 13 end-to-end detection use cases — detection logic paired with an IR response plan — and mapped coverage against sector-specific threats with DeTT&CT and ATT&CK Navigator to produce a prioritised detection roadmap. Redesigned a global Cyber Fusion Centre (people, process, tooling) and wrote 5 client-specific IR playbooks, validated in tabletops and adopted into operations. Built custom NIST CSF-based maturity frameworks for global travel and electronics clients, with metrics-driven governance that made security posture measurable.</p>
+  <ul class="exp-bullets">
+   <li>Cut alert volume by 95%+ on a global retail client's noisiest Microsoft Sentinel detections through behaviour-based logic and allowlisting.</li>
+   <li>Wrote 30+ KQL detection rules from scratch, mapping threat intel to attacker behaviour across Active Directory, endpoints and network.</li>
+   <li>Designed 13 end-to-end detection use cases — detection logic paired with an IR response plan — and mapped coverage against sector-specific threats with DeTT&CT and ATT&CK Navigator to produce a prioritised detection roadmap.</li>
+   <li>Redesigned a global Cyber Fusion Centre (people, process, tooling) and wrote 5 client-specific IR playbooks, validated in tabletops and adopted into operations.</li>
+   <li>Built custom NIST CSF-based maturity frameworks for global travel and electronics clients, with metrics-driven governance that made security posture measurable.</li>
+  </ul>
  </div>
 
  <div class="exp-entry">
   <h3><a href="https://deloitte.com/">Deloitte</a> &ndash; Cyber Risk Consultant</h3>
   <div class="exp-meta">Sept 2021 &ndash; Jan 2023 &middot; London, UK</div>
-  <p>Built policy-as-code compliance checks (PowerShell, Chef) to automate server hardening against CIS benchmarks. Ran MITRE ATT&CK-based threat analysis, producing TTP heatmaps that showed clients where to invest security controls based on their industry, size and threat landscape. Contributed to Zero Trust architecture assessments across client engagements.</p>
+  <ul class="exp-bullets">
+   <li>Built policy-as-code compliance checks (PowerShell, Chef) to automate server hardening against CIS benchmarks.</li>
+   <li>Ran MITRE ATT&CK-based threat analysis, producing TTP heatmaps that showed clients where to invest security controls based on their industry, size and threat landscape.</li>
+   <li>Contributed to Zero Trust architecture assessments across client engagements.</li>
+  </ul>
  </div>
 
 </div>
