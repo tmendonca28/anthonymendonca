@@ -2,7 +2,7 @@
 layout: default
 title: About Me
 permalink: /about-me/
-description: "Anthony Mendonca's CV: detection engineering and adversary emulation at Booz Allen Hamilton, BSides Den Haag speaker, Stratus Red Team contributor. GPEN, GSOC, GWEB."
+description: "Anthony Mendonca's CV: detection engineering and adversary emulation at Booz Allen Hamilton, BSides Den Haag speaker, Stratus Red Team contributor. GCDA, GPEN, GSOC."
 ---
 <h1 id="agm-resumecv" class="no-print">{{ page.title }}</h1>
 
@@ -21,13 +21,29 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
 ## Summary
 
 <div class="cv-prose">
-<p>Cybersecurity professional with a software engineering foundation, specialising in detection engineering, adversary emulation, and application security. At Booz Allen Hamilton, I build enterprise-scale threat detection capabilities, develop SOC use cases, and lead security transformation programs for global clients.</p>
+<p>Security consultant at Booz Allen Hamilton with a software engineering foundation and five years across Booz Allen and Deloitte. My work spans detection engineering, adversary emulation, incident response and cyber risk — and the part I keep coming back to is detection engineering and building the attack tooling that proves detections actually work. GIAC-certified in detection (GCDA), penetration testing (GPEN) and security operations (GSOC).</p>
 </div>
 
 
 ## Certifications
 
 <div class="cert-grid">
+
+ <div class="cert-card">
+  <div class="cert-card-header">
+   <div class="cert-badge"><img src="/images/badge-gcda.png" alt="GCDA badge"></div>
+   <div class="cert-header-text">
+    <div class="cert-verified">[VERIFIED]</div>
+    <div class="cert-name"><a href="https://www.credly.com/badges/eaf5f7d5-b88e-4a74-a562-464378761288">GIAC Certified Detection Analyst (GCDA)</a></div>
+   </div>
+  </div>
+  <div class="cert-terminal">
+   <div class="cert-status">Status: Active</div>
+   <div class="cert-meta">Issued: Dec 2026</div>
+   <div class="cert-meta">Provider: GIAC / SANS</div>
+   <div class="cert-meta">Expires: Dec 2030</div>
+  </div>
+ </div>
 
  <div class="cert-card">
   <div class="cert-card-header">
@@ -139,7 +155,7 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
  </div>
  <span class="skills-label">Detection & Response</span>
  <div class="pills-container">
-  <span class="pill">Microsoft Sentinel</span><span class="pill">Microsoft Defender</span><span class="pill">SIEM Tuning</span><span class="pill">MITRE ATT&CK</span>
+  <span class="pill">Microsoft Sentinel</span><span class="pill">Microsoft Defender</span><span class="pill">SIEM Tuning</span><span class="pill">Detection-as-Code</span><span class="pill">Sigma</span><span class="pill">Threat Hunting</span><span class="pill">MITRE ATT&CK</span>
  </div>
  <span class="skills-label">Application Security</span>
  <div class="pills-container">
@@ -161,19 +177,19 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
  <div class="exp-entry">
   <h3><a href="https://www.boozallen.com/">Booz Allen Hamilton</a> &ndash; Associate, Cyber (Manager level)</h3>
   <div class="exp-meta">Jan 2026 &ndash; present &middot; London, UK &middot; Promoted from Senior Consultant</div>
-  <p>Lead developer of a modular adversary emulation framework in C# and Python (Mythic Apollo) spanning 8 MITRE ATT&CK tactics, with custom evasion tradecraft (AppDomainManager injection, AMSI and ETW bypasses, low-level API evasion techniques) that evaded two leading enterprise EDR platforms. Used in a client cyber testing exercise, it exposed detection gaps in timestomping, in-memory execution and stealthy payload execution; guided the client's detection engineering team on closing them and handed over documentation. Leading detection engineering for global enterprise clients.</p>
+  <p>Solo-built a Windows adversary emulation framework in C# and Python on the Mythic Apollo agent, adding custom tradecraft across eight capability areas from in-memory execution to C2 simulation. Wrote a custom loader (AppDomainManager injection, AMSI and ETW bypasses) that fully evaded two leading enterprise EDR platforms in testing, exposing detection gaps I then documented for the client's defence team.</p>
  </div>
 
  <div class="exp-entry">
   <h3><a href="https://www.boozallen.com/">Booz Allen Hamilton</a> &ndash; Senior Consultant, Cyber</h3>
   <div class="exp-meta">Jan 2023 &ndash; Dec 2025 &middot; London, UK</div>
-  <p>Developed 30+ KQL detection rules in Microsoft Sentinel; authored 5 IR playbooks and 13 MITRE ATT&CK-aligned SOC use cases; led cyber maturity assessments and fusion centre design across logistics, retail, and financial services sectors; led security transformation programs for global enterprise clients.</p>
+  <p>Cut alert volume by 95%+ on a global retail client's noisiest Microsoft Sentinel detections, and wrote 30+ KQL rules from scratch mapping threat intel to attacker behaviour across Active Directory, endpoints and network. Designed 13 end-to-end detection use cases — detection logic paired with an IR response plan — and mapped coverage against sector-specific threats with DeTT&CT and ATT&CK Navigator to produce a prioritised detection roadmap. Redesigned a global Cyber Fusion Centre (people, process, tooling) and wrote 5 client-specific IR playbooks, validated in tabletops and adopted into operations. Built custom NIST CSF-based maturity frameworks for global travel and electronics clients, with metrics-driven governance that made security posture measurable.</p>
  </div>
 
  <div class="exp-entry">
   <h3><a href="https://deloitte.com/">Deloitte</a> &ndash; Cyber Risk Consultant</h3>
   <div class="exp-meta">Sept 2021 &ndash; Jan 2023 &middot; London, UK</div>
-  <p>Designed secure network architectures with Zero Trust strategies; automated server hardening using PowerShell and Chef (CIS benchmarks); MITRE ATT&CK-based TTP heatmaps to prioritise cybersecurity control investments.</p>
+  <p>Built policy-as-code compliance checks (PowerShell, Chef) to automate server hardening against CIS benchmarks. Ran MITRE ATT&CK-based threat analysis, producing TTP heatmaps that showed clients where to invest security controls based on their industry, size and threat landscape. Contributed to Zero Trust architecture assessments across client engagements.</p>
  </div>
 
 </div>
