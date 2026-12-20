@@ -9,14 +9,14 @@ description: "London-based security consultant at Booz Allen Hamilton focused on
 
 
 <h1 class="hero-name">Anthony Mendonca</h1>
-<p class="hero-subtitle">Cybersecurity Professional</p>
+<p class="hero-subtitle">Security Consultant &middot; Detection &amp; Adversary Emulation</p>
 
 <div class="cv-prose">
 <p>I'm an Associate (manager level) in <a href="https://www.boozallen.com/">Booz Allen Hamilton</a>'s cyber practice, with five years in security consulting across Booz Allen and <a href="https://www2.deloitte.com/uk">Deloitte</a>. I've led client work in risk, incident response and security engineering. The work I keep coming back to is detection engineering and adversary emulation: writing detections, and building the attack tooling to check they actually work. That's where I'm going deeper. This site is where I keep everything I'm learning, from security write-ups to book notes and reflections.</p>
 </div>
 
 <div class="pills-container" style="margin: 1em 0 1.8em;">
-<span class="pill">Blue Teaming</span><span class="pill">Threat Hunting</span><span class="pill">Detection Engineering</span><span class="pill">Adversarial Emulation</span><span class="pill">Application Security</span><span class="pill">Offensive Security</span><span class="pill">Secure Development</span>
+<span class="pill">Detection Engineering</span><span class="pill">Adversary Emulation</span><span class="pill">Threat Hunting</span><span class="pill">Detection-as-Code</span><span class="pill">Application Security</span>
 </div>
 
 <div class="year-label">Selected Work</div>
@@ -29,8 +29,8 @@ description: "London-based security consultant at Booz Allen Hamilton focused on
   </a>
   <a href="https://stratus-red-team.cloud/attack-techniques/mitre-attack-coverage-matrices/" class="highlight-card">
     <div class="highlight-type">Open Source</div>
-    <div class="highlight-title">DataDog Stratus Red Team</div>
-    <p class="highlight-desc">Developed a MITRE ATT&CK coverage matrix for Stratus Red Team, featured in DataDog's March 2025 Security Digest.</p>
+    <div class="highlight-title">Datadog Stratus Red Team</div>
+    <p class="highlight-desc">Developed a MITRE ATT&CK coverage matrix for Stratus Red Team, featured in Datadog's March 2025 Security Digest.</p>
   </a>
   <a href="/tech-learning/hunting-malicious-infrastructure/" class="highlight-card">
     <div class="highlight-type">Technical Writing</div>

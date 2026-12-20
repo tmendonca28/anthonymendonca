@@ -229,13 +229,16 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
 
  <div class="project-entry">
   <div class="project-header">
-   <h3><a href="https://stratus-red-team.cloud/attack-techniques/mitre-attack-coverage-matrices/">DataDog - Stratus Red Team</a></h3>
+   <h3><a href="https://stratus-red-team.cloud/attack-techniques/mitre-attack-coverage-matrices/">Datadog - Stratus Red Team</a></h3>
    <div class="pills-container">
-    <span class="pill">Golang</span><span class="pill">Dockerfile</span>
+    <span class="pill">Golang</span><span class="pill">Makefile</span>
    </div>
   </div>
   <div class="exp-meta">Open-source contribution</div>
-  <p>Developed a MITRE ATT&CK coverage matrix for the project, featured in DataDog's March 2025 Security Digest. Also improving the Makefile for better maintainability.</p>
+  <ul class="exp-bullets">
+   <li>Wrote code that generates MITRE ATT&CK coverage matrices from the technique metadata of Datadog's open-source cloud attack-emulation tool; featured in Datadog's March 2025 Security Digest.</li>
+   <li>Had a Makefile maintainability improvement merged upstream.</li>
+  </ul>
  </div>
 
  <div class="project-entry">
@@ -246,18 +249,22 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
    </div>
   </div>
   <div class="exp-meta">MSc thesis project - Queen's University Belfast</div>
-  <p>Network intrusion detection classifier distinguishing malicious from normal traffic using Recurrent Neural Networks and Multilayer Perceptrons.</p>
+  <ul class="exp-bullets">
+   <li>Built deep-learning intrusion classifiers (recurrent neural networks and multilayer perceptrons) in PyTorch on the UNSW-NB15 dataset to separate malicious from benign network traffic.</li>
+  </ul>
  </div>
 
  <div class="project-entry">
   <div class="project-header">
-   <h3><a href="https://github.com/tmendonca28">DeepPhishing</a></h3>
+   <h3><a href="https://github.com/tmendonca28/DeepPhishing">DeepPhishing</a></h3>
    <div class="pills-container">
     <span class="pill">Python</span><span class="pill">Keras</span><span class="pill">Google Colab</span>
    </div>
   </div>
-  <div class="exp-meta">Research project</div>
-  <p>LSTM model to detect and classify malicious domains using PhishTank and Cisco Umbrella 1 million datasets.</p>
+  <div class="exp-meta">Research project &middot; extends my BT internship work on DGA detection</div>
+  <ul class="exp-bullets">
+   <li>Trained an LSTM to classify phishing domains using domain-name entropy, with PhishTank domains as malicious and the Cisco Umbrella top-1M as benign.</li>
+  </ul>
  </div>
 
 </div>
