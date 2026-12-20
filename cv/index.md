@@ -178,8 +178,11 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
   <h3><a href="https://www.boozallen.com/">Booz Allen Hamilton</a> &ndash; Associate, Cyber (Manager level)</h3>
   <div class="exp-meta">Jan 2026 &ndash; present &middot; London, UK &middot; Promoted from Senior Consultant</div>
   <ul class="exp-bullets">
-   <li>Solo-built a Windows adversary emulation framework in C# and Python on the Mythic Apollo agent, adding custom tradecraft across eight capability areas from in-memory execution to C2 simulation.</li>
-   <li>Wrote a custom loader (AppDomainManager injection, AMSI and ETW bypasses) that fully evaded two leading enterprise EDR platforms in testing, exposing detection gaps I then documented for the client's defence team.</li>
+   <li>Designed and built a Windows adversary-emulation framework in C# and Python, extending Mythic Apollo across eight capability areas from in-memory execution to C2.</li>
+   <li>Wrote a custom loader (AppDomainManager injection, AMSI/ETW bypass) that evaded two leading EDRs in testing, then documented the detection gaps for the client's defenders.</li>
+   <li>Owned technical delivery of a Zero Trust architecture review for a global energy company bracing for AI-speed attacks, plus a dashboard mapping every gap to its fix.</li>
+   <li>Vetted 40+ applications back to go-live after a major security incident, guiding app teams to fix insecure configurations or agree compensating controls.</li>
+   <li>Leading day-to-day delivery of an MDR/MSSP selection for a UK national retailer, from MoSCoW-prioritised requirements to the RFP and scoring methodology.</li>
   </ul>
  </div>
 
@@ -187,11 +190,11 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
   <h3><a href="https://www.boozallen.com/">Booz Allen Hamilton</a> &ndash; Senior Consultant, Cyber</h3>
   <div class="exp-meta">Jan 2023 &ndash; Dec 2025 &middot; London, UK</div>
   <ul class="exp-bullets">
-   <li>Cut alert volume by 95%+ on a global retail client's noisiest Microsoft Sentinel detections through behaviour-based logic and allowlisting.</li>
-   <li>Wrote 30+ KQL detection rules from scratch, mapping threat intel to attacker behaviour across Active Directory, endpoints and network.</li>
-   <li>Designed 13 end-to-end detection use cases — detection logic paired with an IR response plan — and mapped coverage against sector-specific threats with DeTT&CT and ATT&CK Navigator to produce a prioritised detection roadmap.</li>
-   <li>Redesigned a global Cyber Fusion Centre (people, process, tooling) and wrote 5 client-specific IR playbooks, validated in tabletops and adopted into operations.</li>
-   <li>Built custom NIST CSF-based maturity frameworks for global travel and electronics clients, with metrics-driven governance that made security posture measurable.</li>
+   <li>Cut alert volume 95%+ on a global retailer's noisiest Microsoft Sentinel detections using behaviour-based logic and allowlisting.</li>
+   <li>Wrote 30+ KQL detections from scratch, turning threat intel into coverage across Active Directory, endpoints and network.</li>
+   <li>Designed 13 end-to-end detection use cases (ATT&CK-mapped logic plus IR response) and a threat-informed detection roadmap built with DeTT&CT and ATT&CK Navigator.</li>
+   <li>Redesigned a global Cyber Fusion Centre across people, process and tooling, and wrote 5 IR playbooks validated in tabletops and adopted.</li>
+   <li>Built custom NIST CSF-based maturity frameworks for two global clients, with metrics that made security posture measurable.</li>
   </ul>
  </div>
 
@@ -199,8 +202,8 @@ description: "Anthony Mendonca's CV: detection engineering and adversary emulati
   <h3><a href="https://deloitte.com/">Deloitte</a> &ndash; Cyber Risk Consultant</h3>
   <div class="exp-meta">Sept 2021 &ndash; Jan 2023 &middot; London, UK</div>
   <ul class="exp-bullets">
-   <li>Built policy-as-code compliance checks (PowerShell, Chef) to automate server hardening against CIS benchmarks.</li>
-   <li>Ran MITRE ATT&CK-based threat analysis, producing TTP heatmaps that showed clients where to invest security controls based on their industry, size and threat landscape.</li>
+   <li>Built policy-as-code compliance checks (PowerShell, Chef) automating server hardening against CIS benchmarks.</li>
+   <li>Produced ATT&CK-based TTP heatmaps showing clients where to invest in security controls for their threat landscape.</li>
    <li>Contributed to Zero Trust architecture assessments across client engagements.</li>
   </ul>
  </div>
