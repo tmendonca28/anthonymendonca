@@ -2,7 +2,7 @@
 layout: default
 title: Anthony Mendonca
 permalink: /
-description: "London-based security consultant at Booz Allen Hamilton focused on detection engineering and adversary emulation, writing on security and growth. GCDA, GPEN, GSOC."
+description: "London-based security consultant at Booz Allen focused on detection engineering and adversary emulation, writing on security and growth. GCDA, GPEN, GSOC, GWEB."
 ---
 
 <img class="right" src="/images/profile-pic.jpg" alt="Anthony in Nairobi" title="Anthony in sunny Nairobi" />
